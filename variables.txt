@@ -1,0 +1,105 @@
+LABORATORY INFORMATION MANAGEMENT SYSTEM (LIMS)
+ VARIABLE DECLARATIION
+
+1. LOGIN VARIABLES
+
+Dim userID As String
+'String is used because a user ID may contain letters and numbers.
+
+Dim username As String
+'String is used because usernames are stored as text.
+
+Dim password As String
+'String is used because passwords are entered and handled as text.
+
+Dim userRole As String
+'String is used because the role is stored as text, e.g. Lab Technician or Lab Manager.
+
+
+2. DATABASE VARIABLES
+
+Dim connectionString As String
+'String is used because the database connection details are stored as text.
+
+Dim connectionStatus As Boolean
+'Boolean because the database connection can only be connected(True) or not connected(False)
+
+ 3. PATIENT VARIABLES
+
+Dim patientID As String
+'String is used because a patient ID may contain letters, numbers or both.
+
+Dim patientName As String
+'String is used because a patient's name consists of text.
+
+Dim patientAge As Integer
+'Integer is used because age is normally recorded as a whole number.
+
+Dim patientGender As String
+'String is used because gender is stored as text.
+
+
+4. SAMPLE VARIABLES
+
+Dim sampleID As String
+'String is used because a sample ID may contain letters and numbers.
+
+Dim sampleType As String
+'String is used because the sample type is stored as text, e.g. Blood or Urine.
+
+Dim dateReceived As Date
+'Date is used because it stores the date the sample was received.
+
+Dim sampleStatus As String
+'String is used because the sample status is stored as text, e.g. Received, Testing or Done.
+
+Dim dateProcessed As Date
+'Date is used because it stores the date the sample was processed.
+
+Dim remarks As String
+'String is used because remarks or additional notes are stored as text.
+
+
+5. TEST VARIABLES
+
+Dim testID As String
+'String is used because a test ID may contain letters and numbers.
+
+Dim testName As String
+'String is used because the name of a laboratory test is stored as text.
+
+Dim testDate As Date
+'Date is used because it stores the date the test was conducted.
+
+Dim assignedTechnician As String
+'String is used because it stores the name or identification of the assigned technician.
+
+Dim referenceRange As String
+'String is used because normal reference ranges may contain numbers, units and symbols.
+
+
+6. RESULT VARIABLES
+
+Dim resultID As String
+'String is used because a result ID may contain letters and numbers.
+
+Dim testResult As String
+'String is used because test results may contain text, numbers or a combination of both.
+
+Dim resultStatus As String
+'String is used because it stores the result status, e.g. Normal or Abnormal.
+
+
+7. REPORT VARIABLES
+
+Dim reportID As String
+'String is used because a report ID may contain letters and numbers.
+
+Dim reportDate As Date
+'Date is used because it stores the date the report was prepared.
+
+Dim verifiedBy As String
+'String is used because it stores the name of the person who verified the report.
+
+Dim reportStatus As String
+'String is used because it stores the report status, e.g. Pending or Verified.
